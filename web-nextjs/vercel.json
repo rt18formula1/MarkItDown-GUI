@@ -1,4 +1,18 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
-  "outputDirectory": ".next"
+  "outputDirectory": ".next",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "markitdown-gui\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://markitdown.meteora-cs.com/:path*",
+      "statusCode": 301
+    }
+  ]
 }
