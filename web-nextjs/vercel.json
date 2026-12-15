@@ -4,6 +4,17 @@
   "outputDirectory": ".next",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "markitdown-gui\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://markitdown.meteora-cs.com/",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
