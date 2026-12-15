@@ -15,14 +15,14 @@
       "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/:path((?!google637c50bff5b0682e\\.html$).*)",
       "has": [
         {
           "type": "host",
           "value": "markitdown-gui\\.vercel\\.app"
         }
       ],
-      "destination": "https://markitdown.meteora-cs.com/:path*",
+      "destination": "https://markitdown.meteora-cs.com/:path",
       "statusCode": 301
     }
   ]
