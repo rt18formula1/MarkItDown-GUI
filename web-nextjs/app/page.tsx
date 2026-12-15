@@ -481,7 +481,8 @@ export default function Home() {
             <Logo className="w-5 h-5 text-amber-600" />
             <span className="text-sm">{t.footer}</span>
           </div>
-          <div className="flex items-center gap-5 text-sm">
+          <div className="flex flex-wrap items-center gap-5 text-sm">
+            <a href="mailto:support@meteora-cs.com" className="text-stone-500 hover:text-stone-900 transition-colors">support@meteora-cs.com</a>
             <a href={BOOTH_URL} target="_blank" rel="noopener noreferrer" className="text-stone-500 hover:text-stone-900 transition-colors">
               BOOTH
             </a>
