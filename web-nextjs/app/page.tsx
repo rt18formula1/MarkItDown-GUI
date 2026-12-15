@@ -64,6 +64,14 @@ const translations = {
     ctaTitle: 'ファイル変換に時間をかける時代は、',
     ctaSubtitle: 'もう終わりにしよう。ターミナルを開く時間も、コマンドを調べる時間も、もっと有効に使えるはず。メニューバーから、いつでもすぐに。',
     ctaButton: 'BOOTHで購入する',
+    faqTitle: 'よくある質問',
+    faqs: [
+      { q: 'MarkItDown-GUIとは何ですか？', a: 'PDF・Word・Excel・PowerPointなどのファイルを、ドラッグ＆ドロップでMarkdownに変換するmacOS向けアプリです。MicrosoftのオープンソースツールMarkItDownを、ターミナルやPython環境なしで使えます。' },
+      { q: '対応OSは何ですか？', a: 'macOSに対応しています。WindowsとLinuxには対応していません。' },
+      { q: '価格はいくらですか？', a: '500円の買い切りで、BOOTHでダウンロード販売しています。' },
+      { q: 'ターミナルやPythonの準備は必要ですか？', a: '必要ありません。ファイルをドラッグ＆ドロップするだけで変換でき、結果はプレビューで確認してワンクリックでコピーできます。' },
+      { q: '問い合わせ先はどこですか？', a: 'support@meteora-cs.com までご連絡ください。' },
+    ],
     footer: 'MarkItDown-GUI — AIをもっと効率的に使うための、小さなユーティリティ。',
     footerLinks: 'BOOTH / GitHub',
   },
@@ -123,6 +131,14 @@ const translations = {
     ctaTitle: 'The era of wasting time on file conversion?',
     ctaSubtitle: "Let's end it. The time you spend opening a terminal or looking up commands could be better spent. From the menu bar, anytime. A small utility for more efficient AI usage.",
     ctaButton: 'Purchase on BOOTH',
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      { q: 'What is MarkItDown-GUI?', a: 'A macOS app that converts PDF, Word, Excel, PowerPoint and other files to Markdown by drag and drop. It lets you use Microsoft\'s open-source MarkItDown without a terminal or Python setup.' },
+      { q: 'Which OS does it support?', a: 'macOS only. Windows and Linux are not supported.' },
+      { q: 'How much does it cost?', a: '500 JPY, one-time purchase, available as a download on BOOTH.' },
+      { q: 'Do I need a terminal or Python?', a: 'No. Just drag and drop a file to convert it, preview the result, and copy it with one click.' },
+      { q: 'How can I contact you?', a: 'Please email support@meteora-cs.com.' },
+    ],
     footer: 'MarkItDown-GUI — a small utility for more efficient AI usage.',
     footerLinks: 'BOOTH / GitHub',
   },
@@ -443,6 +459,23 @@ export default function Home() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section id="faq" className="max-w-5xl mx-auto px-6 py-12 md:py-20">
+        <div className="reveal text-center mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-stone-900">
+            {t.faqTitle}
+          </h2>
+        </div>
+        <div className="max-w-3xl mx-auto space-y-4">
+          {t.faqs.map((faq) => (
+            <div key={faq.q} className="reveal bg-white border border-stone-200 p-6 md:p-7 rounded-2xl">
+              <h3 className="text-base font-semibold text-stone-900 mb-2">{faq.q}</h3>
+              <p className="text-stone-500 text-sm leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
         </div>
       </section>
 

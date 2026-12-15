@@ -1,0 +1,39 @@
+# MarkItDown-GUI
+
+> MarkItDown-GUIは、PDF・Word・Excel・PowerPointをドラッグ＆ドロップでMarkdownに変換するmacOS向けアプリです。ターミナルやPython環境は不要で、AIに資料を読み込ませる前処理に使えます。
+
+## 概要
+
+- 商品名: MarkItDown-GUI
+- URL: https://markitdown.meteora-cs.com/
+- 対応OS: macOS（Windows・Linux非対応）
+- 価格: 500円（買い切り、BOOTHでダウンロード販売）
+- 購入: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- 問い合わせ: support@meteora-cs.com
+- 変換エンジン: MicrosoftのオープンソースツールMarkItDown
+
+## 使い方
+
+1. 変換したいPDFやOfficeファイルを、アプリのウィンドウにドラッグ＆ドロップします。
+2. MarkItDownエンジンが自動でMarkdownに変換します。
+3. プレビューで確認し、ワンクリックでコピーしてAIツールに貼り付けます。
+
+## よくある質問
+
+### MarkItDown-GUIとは何ですか？
+PDF・Word・Excel・PowerPointなどのファイルを、ドラッグ＆ドロップでMarkdownに変換するmacOS向けアプリです。
+
+### 対応OSは何ですか？
+macOSに対応しています。WindowsとLinuxには対応していません。
+
+### 価格はいくらですか？
+500円の買い切りで、BOOTHでダウンロード販売しています。
+
+### ターミナルやPythonの準備は必要ですか？
+必要ありません。ファイルをドラッグ＆ドロップするだけで変換できます。
+
+### 問い合わせ先はどこですか？
+support@meteora-cs.com までご連絡ください。
+
+Sitemap: https://markitdown.meteora-cs.com/sitemap.xml
