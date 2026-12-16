@@ -1,4 +1,6 @@
-export type Lang = 'ja' | 'en' | 'zh' | 'ko' | 'hi' | 'es' | 'pt' | 'de' | 'fr' | 'it' | 'nl' | 'ru' | 'ar' | 'id' | 'vi' | 'th' | 'tr' | 'pl' | 'sv' | 'uk' | 'cs' | 'da' | 'fi' | 'no' | 'hu' | 'ro' | 'sk' | 'bg' | 'hr' | 'sl' | 'lt' | 'lv' | 'et' | 'el' | 'he' | 'fa' | 'ur' | 'bn' | 'ta' | 'te' | 'mr' | 'gu' | 'kn' | 'ml' | 'pa' | 'sw' | 'fil' | 'ms';
+import type { Lang } from './languages';
+
+export type { Lang };
 
 export const translations = {
   ja: {

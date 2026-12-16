@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { translations, type Lang } from '../_lib/translations';
+import LanguageSwitcher from './language-switcher';
 
 const BOOTH_URL = 'https://meteor-cs.booth.pm/items/9057523';
 const GITHUB_URL = 'https://github.com/rt18formula1/MarkItDown-GUI';
@@ -107,57 +108,6 @@ export default function Home({ lang }: { lang: Lang }) {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const langLinks = [
-    { code: 'ja', href: '/', hrefLang: 'ja', label: '日本語' },
-    { code: 'en', href: '/en', hrefLang: 'en', label: 'English' },
-    { code: 'zh', href: '/zh', hrefLang: 'zh-CN', label: '简体中文' },
-    { code: 'ko', href: '/ko', hrefLang: 'ko', label: '한국어' },
-    { code: 'hi', href: '/hi', hrefLang: 'hi', label: 'हिन्दी' },
-    { code: 'es', href: '/es', hrefLang: 'es', label: 'Español' },
-    { code: 'pt', href: '/pt', hrefLang: 'pt', label: 'Português' },
-    { code: 'de', href: '/de', hrefLang: 'de', label: 'Deutsch' },
-    { code: 'fr', href: '/fr', hrefLang: 'fr', label: 'Français' },
-    { code: 'it', href: '/it', hrefLang: 'it', label: 'Italiano' },
-    { code: 'nl', href: '/nl', hrefLang: 'nl', label: 'Nederlands' },
-    { code: 'ru', href: '/ru', hrefLang: 'ru', label: 'Русский' },
-    { code: 'ar', href: '/ar', hrefLang: 'ar', label: 'العربية' },
-    { code: 'id', href: '/id', hrefLang: 'id', label: 'Bahasa Indonesia' },
-    { code: 'vi', href: '/vi', hrefLang: 'vi', label: 'Tiếng Việt' },
-    { code: 'th', href: '/th', hrefLang: 'th', label: 'ไทย' },
-    { code: 'tr', href: '/tr', hrefLang: 'tr', label: 'Türkçe' },
-    { code: 'pl', href: '/pl', hrefLang: 'pl', label: 'Polski' },
-    { code: 'sv', href: '/sv', hrefLang: 'sv', label: 'Svenska' },
-    { code: 'uk', href: '/uk', hrefLang: 'uk', label: 'Українська' },
-    { code: 'cs', href: '/cs', hrefLang: 'cs', label: 'Čeština' },
-    { code: 'da', href: '/da', hrefLang: 'da', label: 'Dansk' },
-    { code: 'fi', href: '/fi', hrefLang: 'fi', label: 'Suomi' },
-    { code: 'no', href: '/no', hrefLang: 'no', label: 'Norsk' },
-    { code: 'hu', href: '/hu', hrefLang: 'hu', label: 'Magyar' },
-    { code: 'ro', href: '/ro', hrefLang: 'ro', label: 'Română' },
-    { code: 'sk', href: '/sk', hrefLang: 'sk', label: 'Slovenčina' },
-    { code: 'bg', href: '/bg', hrefLang: 'bg', label: 'Български' },
-    { code: 'hr', href: '/hr', hrefLang: 'hr', label: 'Hrvatski' },
-    { code: 'sl', href: '/sl', hrefLang: 'sl', label: 'Slovenščina' },
-    { code: 'lt', href: '/lt', hrefLang: 'lt', label: 'Lietuvių' },
-    { code: 'lv', href: '/lv', hrefLang: 'lv', label: 'Latviešu' },
-    { code: 'et', href: '/et', hrefLang: 'et', label: 'Eesti' },
-    { code: 'el', href: '/el', hrefLang: 'el', label: 'Ελληνικά' },
-    { code: 'he', href: '/he', hrefLang: 'he', label: 'עברית' },
-    { code: 'fa', href: '/fa', hrefLang: 'fa', label: 'فارسی' },
-    { code: 'ur', href: '/ur', hrefLang: 'ur', label: 'اردو' },
-    { code: 'bn', href: '/bn', hrefLang: 'bn', label: 'বাংলা' },
-    { code: 'ta', href: '/ta', hrefLang: 'ta', label: 'தமிழ்' },
-    { code: 'te', href: '/te', hrefLang: 'te', label: 'తెలుగు' },
-    { code: 'mr', href: '/mr', hrefLang: 'mr', label: 'मराठी' },
-    { code: 'gu', href: '/gu', hrefLang: 'gu', label: 'ગુજરાતી' },
-    { code: 'kn', href: '/kn', hrefLang: 'kn', label: 'ಕನ್ನಡ' },
-    { code: 'ml', href: '/ml', hrefLang: 'ml', label: 'മലയാളം' },
-    { code: 'pa', href: '/pa', hrefLang: 'pa', label: 'ਪੰਜਾਬੀ' },
-    { code: 'sw', href: '/sw', hrefLang: 'sw', label: 'Kiswahili' },
-    { code: 'fil', href: '/fil', hrefLang: 'fil', label: 'Filipino' },
-    { code: 'ms', href: '/ms', hrefLang: 'ms', label: 'Bahasa Melayu' },
-  ].filter((link) => link.code !== lang);
-
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 grain">
       {/* Nav */}
@@ -168,33 +118,24 @@ export default function Home({ lang }: { lang: Lang }) {
             : 'bg-transparent border-b border-transparent'
         }`}
       >
-        <div className="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center gap-3">
           <a href="#top" className="flex items-center gap-2 text-stone-900 font-semibold tracking-tight">
             <Logo className="w-6 h-6 text-amber-600" />
             <span>MarkItDown-GUI</span>
           </a>
-          <div className="flex items-center gap-4 sm:gap-6">
+          <div className="flex items-center gap-2 sm:gap-6">
             <a href="#features" className="hidden sm:inline text-sm text-stone-600 hover:text-stone-900 transition-colors">
               {t.navFeatures}
             </a>
             <a href="#how" className="hidden sm:inline text-sm text-stone-600 hover:text-stone-900 transition-colors">
               {t.navHowItWorks}
             </a>
-            {langLinks.map((link) => (
-              <a
-                key={link.code}
-                href={link.href}
-                hrefLang={link.hrefLang}
-                className="text-sm text-stone-600 hover:text-stone-900 transition-colors whitespace-nowrap"
-              >
-                {link.label}
-              </a>
-            ))}
+            <LanguageSwitcher lang={lang} autoRedirect />
             <a
               href={BOOTH_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-2 bg-stone-900 text-stone-50 text-sm font-medium rounded-full hover:bg-stone-800 transition-colors"
+              className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap px-3.5 py-2.5 sm:px-4 bg-stone-900 text-stone-50 text-sm font-medium rounded-full hover:bg-stone-800 transition-colors"
             >
               {t.navBuy}
               <ArrowRight className="w-3.5 h-3.5" />
@@ -436,11 +377,7 @@ export default function Home({ lang }: { lang: Lang }) {
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="text-stone-500 hover:text-stone-900 transition-colors">
               GitHub
             </a>
-            {langLinks.map((link) => (
-              <a key={link.code} href={link.href} hrefLang={link.hrefLang} className="text-stone-500 hover:text-stone-900 transition-colors">
-                {link.label}
-              </a>
-            ))}
+            <LanguageSwitcher lang={lang} placement="top" />
           </div>
         </div>
       </footer>
