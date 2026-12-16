@@ -134,6 +134,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'no', href: '/no', hrefLang: 'no', label: 'Norsk' },
     { code: 'hu', href: '/hu', hrefLang: 'hu', label: 'Magyar' },
     { code: 'ro', href: '/ro', hrefLang: 'ro', label: 'Română' },
+    { code: 'sk', href: '/sk', hrefLang: 'sk', label: 'Slovenčina' },
   ].filter((link) => link.code !== lang);
 
   return (
