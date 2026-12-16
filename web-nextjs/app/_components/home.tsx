@@ -151,6 +151,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'mr', href: '/mr', hrefLang: 'mr', label: 'मराठी' },
     { code: 'gu', href: '/gu', hrefLang: 'gu', label: 'ગુજરાતી' },
     { code: 'kn', href: '/kn', hrefLang: 'kn', label: 'ಕನ್ನಡ' },
+    { code: 'ml', href: '/ml', hrefLang: 'ml', label: 'മലയാളം' },
   ].filter((link) => link.code !== lang);
 
   return (
