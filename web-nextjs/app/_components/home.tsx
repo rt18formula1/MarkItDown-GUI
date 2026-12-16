@@ -154,6 +154,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'ml', href: '/ml', hrefLang: 'ml', label: 'മലയാളം' },
     { code: 'pa', href: '/pa', hrefLang: 'pa', label: 'ਪੰਜਾਬੀ' },
     { code: 'sw', href: '/sw', hrefLang: 'sw', label: 'Kiswahili' },
+    { code: 'fil', href: '/fil', hrefLang: 'fil', label: 'Filipino' },
   ].filter((link) => link.code !== lang);
 
   return (
