@@ -124,6 +124,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'id', href: '/id', hrefLang: 'id', label: 'Bahasa Indonesia' },
     { code: 'vi', href: '/vi', hrefLang: 'vi', label: 'Tiếng Việt' },
     { code: 'th', href: '/th', hrefLang: 'th', label: 'ไทย' },
+    { code: 'tr', href: '/tr', hrefLang: 'tr', label: 'Türkçe' },
   ].filter((link) => link.code !== lang);
 
   return (
