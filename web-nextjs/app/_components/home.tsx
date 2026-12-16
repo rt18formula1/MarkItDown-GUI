@@ -141,6 +141,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'lt', href: '/lt', hrefLang: 'lt', label: 'Lietuvių' },
     { code: 'lv', href: '/lv', hrefLang: 'lv', label: 'Latviešu' },
     { code: 'et', href: '/et', hrefLang: 'et', label: 'Eesti' },
+    { code: 'el', href: '/el', hrefLang: 'el', label: 'Ελληνικά' },
   ].filter((link) => link.code !== lang);
 
   return (
