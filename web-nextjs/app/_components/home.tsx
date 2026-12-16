@@ -112,6 +112,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'en', href: '/en', hrefLang: 'en', label: 'English' },
     { code: 'zh', href: '/zh', hrefLang: 'zh-CN', label: '简体中文' },
     { code: 'ko', href: '/ko', hrefLang: 'ko', label: '한국어' },
+    { code: 'hi', href: '/hi', hrefLang: 'hi', label: 'हिन्दी' },
   ].filter((link) => link.code !== lang);
 
   return (
