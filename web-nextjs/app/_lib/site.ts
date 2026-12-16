@@ -15,7 +15,7 @@ const copy = {
     twitterDescription:
       "ドラッグ＆ドロップでMarkdownに変換。ターミナル不要のmacOS向けユーティリティです。",
     locale: "ja_JP",
-    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -41,7 +41,7 @@ const copy = {
     twitterDescription:
       "Drag and drop to convert files to Markdown. A macOS utility that needs no terminal.",
     locale: "en_US",
-    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -68,7 +68,7 @@ const copy = {
     twitterDescription:
       "拖放即可把文件转换成 Markdown。一款无需终端的 macOS 工具。",
     locale: "zh_CN",
-    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -95,7 +95,7 @@ const copy = {
     twitterDescription:
       "드래그 앤 드롭으로 파일을 Markdown으로 변환. 터미널이 필요 없는 macOS 유틸리티입니다.",
     locale: "ko_KR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -122,7 +122,7 @@ const copy = {
     twitterDescription:
       "ड्रैग एंड ड्रॉप से फ़ाइलों को Markdown में बदलें। टर्मिनल की ज़रूरत न पड़ने वाली macOS उपयोगिता।",
     locale: "hi_IN",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -149,7 +149,7 @@ const copy = {
     twitterDescription:
       "Arrastra y suelta para convertir archivos a Markdown. Una utilidad para macOS que no necesita terminal.",
     locale: "es_ES",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "pt_BR", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "pt_BR", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -176,7 +176,7 @@ const copy = {
     twitterDescription:
       "Arraste e solte para converter arquivos para Markdown. Um utilitário para macOS que não precisa de terminal.",
     locale: "pt_BR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "de_DE", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "de_DE", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -203,7 +203,7 @@ const copy = {
     twitterDescription:
       "Ziehen und ablegen, um Dateien in Markdown umzuwandeln. Ein Dienstprogramm für macOS, das kein Terminal braucht.",
     locale: "de_DE",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "fr_FR"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "fr_FR", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -230,7 +230,7 @@ const copy = {
     twitterDescription:
       "Glissez-déposez pour convertir vos fichiers en Markdown. Un utilitaire pour macOS qui n’a pas besoin du terminal.",
     locale: "fr_FR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "it_IT"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -244,6 +244,33 @@ const copy = {
       "MarkItDown-GUI est une application pour macOS qui convertit les fichiers PDF, Word, Excel et PowerPoint en Markdown par simple glisser-déposer.",
     appDescription:
       "Une interface graphique pour macOS pour MarkItDown, l’outil open source de Microsoft, qui n’a besoin ni du terminal ni d’un environnement Python. Glissez-déposez un fichier pour le convertir en Markdown, vérifiez le résultat et copiez-le en un clic.",
+    authorName: "Ryusei Tsukamoto",
+    authorAlternateName: "塚本隆正",
+  },
+  it: {
+    path: "/it",
+    title: "MarkItDown-GUI｜Converti file PDF e Office in Markdown su macOS",
+    description:
+      "MarkItDown-GUI è un’app per macOS che converte file PDF, Word, Excel e PowerPoint in Markdown con un semplice trascina e rilascia, senza terminale né ambiente Python. Ideale per preparare i documenti prima di affidarli all’IA.",
+    ogDescription:
+      "Converti file PDF, Word, Excel e PowerPoint in Markdown trascinando e rilasciando. Una utility per la barra dei menu di macOS, senza terminale né ambiente Python.",
+    twitterDescription:
+      "Trascina e rilascia per convertire i file in Markdown. Una utility per macOS che non ha bisogno del terminale.",
+    locale: "it_IT",
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR"],
+    keywords: [
+      "MarkItDown",
+      "MarkItDown-GUI",
+      "convertitore Markdown",
+      "PDF in Markdown",
+      "Word in Markdown",
+      "macOS",
+      "pre-elaborazione per l’IA",
+    ],
+    websiteDescription:
+      "MarkItDown-GUI è un’app per macOS che converte file PDF, Word, Excel e PowerPoint in Markdown con un semplice trascina e rilascia.",
+    appDescription:
+      "Un’interfaccia grafica per macOS per MarkItDown, lo strumento open source di Microsoft, che non ha bisogno né del terminale né di un ambiente Python. Trascina e rilascia un file per convertirlo in Markdown, verifica il risultato e copialo con un clic.",
     authorName: "Ryusei Tsukamoto",
     authorAlternateName: "塚本隆正",
   },
@@ -268,6 +295,7 @@ export function siteMetadata(lang: Lang): Metadata {
         pt: "/pt",
         de: "/de",
         fr: "/fr",
+        it: "/it",
         "x-default": "/",
       },
     },
