@@ -121,6 +121,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'nl', href: '/nl', hrefLang: 'nl', label: 'Nederlands' },
     { code: 'ru', href: '/ru', hrefLang: 'ru', label: 'Русский' },
     { code: 'ar', href: '/ar', hrefLang: 'ar', label: 'العربية' },
+    { code: 'id', href: '/id', hrefLang: 'id', label: 'Bahasa Indonesia' },
   ].filter((link) => link.code !== lang);
 
   return (
