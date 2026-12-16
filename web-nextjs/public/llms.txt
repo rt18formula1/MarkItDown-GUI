@@ -20,6 +20,7 @@
 - アラビア語: https://markitdown.meteora-cs.com/ar
 - インドネシア語: https://markitdown.meteora-cs.com/id
 - ベトナム語: https://markitdown.meteora-cs.com/vi
+- タイ語: https://markitdown.meteora-cs.com/th
 - 対応OS: macOS（Windows・Linux非対応）
 - 価格: 500円（買い切り、BOOTHでダウンロード販売）
 - 購入: https://meteor-cs.booth.pm/items/9057523
@@ -70,6 +71,7 @@ MarkItDown-GUI is a macOS app that converts PDF, Word, Excel, and PowerPoint fil
 - URL (Arabic): https://markitdown.meteora-cs.com/ar
 - URL (Indonesian): https://markitdown.meteora-cs.com/id
 - URL (Vietnamese): https://markitdown.meteora-cs.com/vi
+- URL (Thai): https://markitdown.meteora-cs.com/th
 - OS: macOS (Windows and Linux are not supported)
 - Price: 500 JPY, one-time purchase, available as a download on BOOTH
 - Purchase: https://meteor-cs.booth.pm/items/9057523
@@ -121,6 +123,7 @@ MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel
 - URL（阿拉伯语）: https://markitdown.meteora-cs.com/ar
 - URL（印度尼西亚语）: https://markitdown.meteora-cs.com/id
 - URL（越南语）: https://markitdown.meteora-cs.com/vi
+- URL（泰语）: https://markitdown.meteora-cs.com/th
 - 支持系统: macOS（不支持 Windows 和 Linux）
 - 价格: 500 日元，一次性购买，在 BOOTH 以下载形式销售
 - 购买: https://meteor-cs.booth.pm/items/9057523
@@ -173,6 +176,7 @@ MarkItDown-GUI는 PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으
 - URL (아랍어): https://markitdown.meteora-cs.com/ar
 - URL (인도네시아어): https://markitdown.meteora-cs.com/id
 - URL (베트남어): https://markitdown.meteora-cs.com/vi
+- URL (태국어): https://markitdown.meteora-cs.com/th
 - 지원 OS: macOS (Windows와 Linux는 지원하지 않음)
 - 가격: 500엔, 일회성 구매, BOOTH에서 다운로드 판매
 - 구매: https://meteor-cs.booth.pm/items/9057523
@@ -224,6 +228,7 @@ MarkItDown-GUI एक macOS ऐप है जो PDF, Word, Excel और PowerPo
 - URL (अरबी): https://markitdown.meteora-cs.com/ar
 - URL (इंडोनेशियाई): https://markitdown.meteora-cs.com/id
 - URL (वियतनामी): https://markitdown.meteora-cs.com/vi
+- URL (थाई): https://markitdown.meteora-cs.com/th
 - समर्थित OS: macOS (Windows और Linux समर्थित नहीं हैं)
 - कीमत: 500 येन, एक बार की खरीद, BOOTH पर डाउनलोड के रूप में उपलब्ध
 - खरीद: https://meteor-cs.booth.pm/items/9057523
@@ -276,6 +281,9 @@ MarkItDown-GUI es una app para macOS que convierte archivos PDF, Word, Excel y P
 - URL (árabe): https://markitdown.meteora-cs.com/ar
 - URL (indonesio): https://markitdown.meteora-cs.com/id
 - URL (vietnamita): https://markitdown.meteora-cs.com/vi
+- URL (tailandese): https://markitdown.meteora-cs.com/th
+- URL (tailandês): https://markitdown.meteora-cs.com/th
+- URL (tailandés): https://markitdown.meteora-cs.com/th
 - Sistema: macOS (no es compatible con Windows ni Linux)
 - Precio: 500 yenes, pago único, disponible como descarga en BOOTH
 - Compra: https://meteor-cs.booth.pm/items/9057523
@@ -378,6 +386,7 @@ MarkItDown-GUI ist eine App für macOS, die PDF-, Word-, Excel- und PowerPoint-D
 - URL (Arabisch): https://markitdown.meteora-cs.com/ar
 - URL (Indonesisch): https://markitdown.meteora-cs.com/id
 - URL (Vietnamesisch): https://markitdown.meteora-cs.com/vi
+- URL (Thailändisch): https://markitdown.meteora-cs.com/th
 - System: macOS (Windows und Linux werden nicht unterstützt)
 - Preis: 500 Yen, Einmalzahlung, als Download auf BOOTH erhältlich
 - Kauf: https://meteor-cs.booth.pm/items/9057523
@@ -428,6 +437,7 @@ MarkItDown-GUI est une application pour macOS qui convertit les fichiers PDF, Wo
 - URL (arabe) : https://markitdown.meteora-cs.com/ar
 - URL (indonésien) : https://markitdown.meteora-cs.com/id
 - URL (vietnamien) : https://markitdown.meteora-cs.com/vi
+- URL (thaï) : https://markitdown.meteora-cs.com/th
 - Système : macOS (Windows et Linux ne sont pas pris en charge)
 - Prix : 500 yens, paiement unique, disponible en téléchargement sur BOOTH
 - Achat : https://meteor-cs.booth.pm/items/9057523
@@ -528,6 +538,7 @@ MarkItDown-GUI is een app voor macOS die PDF-, Word-, Excel- en PowerPoint-besta
 - URL (Arabisch): https://markitdown.meteora-cs.com/ar
 - URL (Indonesisch): https://markitdown.meteora-cs.com/id
 - URL (Vietnamees): https://markitdown.meteora-cs.com/vi
+- URL (Thais): https://markitdown.meteora-cs.com/th
 - Systeem: macOS (Windows en Linux worden niet ondersteund)
 - Prijs: 500 yen, eenmalige aankoop, als download verkrijgbaar op BOOTH
 - Aankoop: https://meteor-cs.booth.pm/items/9057523
@@ -567,6 +578,7 @@ MarkItDown-GUI — приложение для macOS, которое преоб�
 - URL (арабский): https://markitdown.meteora-cs.com/ar
 - URL (индонезийский): https://markitdown.meteora-cs.com/id
 - URL (вьетнамский): https://markitdown.meteora-cs.com/vi
+- URL (тайский): https://markitdown.meteora-cs.com/th
 - URL (японский): https://markitdown.meteora-cs.com/
 - URL (английский): https://markitdown.meteora-cs.com/en
 - URL (упрощённый китайский): https://markitdown.meteora-cs.com/zh
@@ -616,6 +628,7 @@ MarkItDown-GUI تطبيق لنظام macOS يحوّل ملفات PDF وWord وEx
 - URL (العربية): https://markitdown.meteora-cs.com/ar
 - URL (الإندونيسية): https://markitdown.meteora-cs.com/id
 - URL (الفيتنامية): https://markitdown.meteora-cs.com/vi
+- URL (التايلاندية): https://markitdown.meteora-cs.com/th
 - URL (اليابانية): https://markitdown.meteora-cs.com/
 - URL (الإنجليزية): https://markitdown.meteora-cs.com/en
 - URL (الصينية المبسطة): https://markitdown.meteora-cs.com/zh
@@ -665,6 +678,7 @@ MarkItDown-GUI adalah aplikasi untuk macOS yang mengonversi berkas PDF, Word, Ex
 - Produk: MarkItDown-GUI
 - URL (Bahasa Indonesia): https://markitdown.meteora-cs.com/id
 - URL (Bahasa Vietnam): https://markitdown.meteora-cs.com/vi
+- URL (Bahasa Thai): https://markitdown.meteora-cs.com/th
 - URL (Bahasa Jepang): https://markitdown.meteora-cs.com/
 - URL (Bahasa Inggris): https://markitdown.meteora-cs.com/en
 - URL (Bahasa Tionghoa Sederhana): https://markitdown.meteora-cs.com/zh
@@ -714,6 +728,7 @@ MarkItDown-GUI là ứng dụng dành cho macOS chuyển đổi tệp PDF, Word,
 
 - Sản phẩm: MarkItDown-GUI
 - URL (Tiếng Việt): https://markitdown.meteora-cs.com/vi
+- URL (Tiếng Thái): https://markitdown.meteora-cs.com/th
 - URL (Tiếng Nhật): https://markitdown.meteora-cs.com/
 - URL (Tiếng Anh): https://markitdown.meteora-cs.com/en
 - URL (Tiếng Trung giản thể): https://markitdown.meteora-cs.com/zh
@@ -757,5 +772,56 @@ Không. Chỉ cần kéo và thả tệp để chuyển đổi.
 
 #### Làm thế nào để liên hệ với bạn?
 Vui lòng gửi email tới support@meteora-cs.com.
+
+## ไทย
+
+MarkItDown-GUI เป็นแอปสำหรับ macOS ที่แปลงไฟล์ PDF, Word, Excel และ PowerPoint เป็น Markdown เพียงลากแล้ววาง ช่วยให้คุณใช้ MarkItDown เครื่องมือโอเพนซอร์สของ Microsoft ได้โดยไม่ต้องใช้เทอร์มินัลหรือสภาพแวดล้อม Python จึงเหมาะสำหรับการเตรียมเอกสารก่อนส่งให้เครื่องมือ AI
+
+- ผลิตภัณฑ์: MarkItDown-GUI
+- URL (ไทย): https://markitdown.meteora-cs.com/th
+- URL (ญี่ปุ่น): https://markitdown.meteora-cs.com/
+- URL (อังกฤษ): https://markitdown.meteora-cs.com/en
+- URL (จีนตัวย่อ): https://markitdown.meteora-cs.com/zh
+- URL (เกาหลี): https://markitdown.meteora-cs.com/ko
+- URL (ฮินดี): https://markitdown.meteora-cs.com/hi
+- URL (สเปน): https://markitdown.meteora-cs.com/es
+- URL (โปรตุเกส): https://markitdown.meteora-cs.com/pt
+- URL (เยอรมัน): https://markitdown.meteora-cs.com/de
+- URL (ฝรั่งเศส): https://markitdown.meteora-cs.com/fr
+- URL (อิตาลี): https://markitdown.meteora-cs.com/it
+- URL (ดัตช์): https://markitdown.meteora-cs.com/nl
+- URL (รัสเซีย): https://markitdown.meteora-cs.com/ru
+- URL (อาหรับ): https://markitdown.meteora-cs.com/ar
+- URL (อินโดนีเซีย): https://markitdown.meteora-cs.com/id
+- URL (เวียดนาม): https://markitdown.meteora-cs.com/vi
+- ระบบปฏิบัติการ: macOS (ไม่รองรับ Windows และ Linux)
+- ราคา: 500 เยน ซื้อครั้งเดียว พร้อมให้ดาวน์โหลดบน BOOTH
+- ซื้อ: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- ติดต่อ: support@meteora-cs.com
+- เอนจินการแปลง: MarkItDown เครื่องมือโอเพนซอร์สของ Microsoft
+
+### วิธีใช้งาน
+
+1. ลากไฟล์ PDF หรือ Office ที่ต้องการแปลงแล้ววางลงในหน้าต่างแอป
+2. เอนจิน MarkItDown จะแปลงไฟล์เป็น Markdown โดยอัตโนมัติ
+3. ตรวจสอบผลลัพธ์ในตัวแสดงตัวอย่าง คัดลอกด้วยคลิกเดียว แล้ววางลงในเครื่องมือ AI ของคุณ
+
+### คำถามที่พบบ่อย
+
+#### MarkItDown-GUI คืออะไร?
+แอปสำหรับ macOS ที่แปลงไฟล์ PDF, Word, Excel, PowerPoint และไฟล์อื่น ๆ เป็น Markdown เพียงลากแล้ววาง ช่วยให้คุณใช้ MarkItDown เครื่องมือโอเพนซอร์สของ Microsoft ได้โดยไม่ต้องใช้เทอร์มินัลหรือสภาพแวดล้อม Python
+
+#### รองรับระบบปฏิบัติการใดบ้าง?
+เฉพาะ macOS เท่านั้น ไม่รองรับ Windows และ Linux
+
+#### ราคาเท่าไร?
+500 เยน ซื้อครั้งเดียว พร้อมให้ดาวน์โหลดบน BOOTH
+
+#### จำเป็นต้องใช้เทอร์มินัลหรือตั้งค่า Python หรือไม่?
+ไม่จำเป็น เพียงลากแล้ววางไฟล์เพื่อแปลง
+
+#### ติดต่อได้อย่างไร?
+กรุณาส่งอีเมลมาที่ support@meteora-cs.com
 
 Sitemap: https://markitdown.meteora-cs.com/sitemap.xml

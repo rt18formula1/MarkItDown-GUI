@@ -123,6 +123,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'ar', href: '/ar', hrefLang: 'ar', label: 'العربية' },
     { code: 'id', href: '/id', hrefLang: 'id', label: 'Bahasa Indonesia' },
     { code: 'vi', href: '/vi', hrefLang: 'vi', label: 'Tiếng Việt' },
+    { code: 'th', href: '/th', hrefLang: 'th', label: 'ไทย' },
   ].filter((link) => link.code !== lang);
 
   return (
