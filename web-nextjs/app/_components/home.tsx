@@ -150,6 +150,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'te', href: '/te', hrefLang: 'te', label: 'తెలుగు' },
     { code: 'mr', href: '/mr', hrefLang: 'mr', label: 'मराठी' },
     { code: 'gu', href: '/gu', hrefLang: 'gu', label: 'ગુજરાતી' },
+    { code: 'kn', href: '/kn', hrefLang: 'kn', label: 'ಕನ್ನಡ' },
   ].filter((link) => link.code !== lang);
 
   return (
