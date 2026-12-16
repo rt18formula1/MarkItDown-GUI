@@ -120,6 +120,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'it', href: '/it', hrefLang: 'it', label: 'Italiano' },
     { code: 'nl', href: '/nl', hrefLang: 'nl', label: 'Nederlands' },
     { code: 'ru', href: '/ru', hrefLang: 'ru', label: 'Русский' },
+    { code: 'ar', href: '/ar', hrefLang: 'ar', label: 'العربية' },
   ].filter((link) => link.code !== lang);
 
   return (
@@ -300,7 +301,7 @@ export default function Home({ lang }: { lang: Lang }) {
             {t.audienceTitle}
           </h2>
           <p className="text-stone-600 leading-relaxed mb-6">{t.audienceText}</p>
-          <p className="text-stone-700 font-medium leading-relaxed border-l-2 border-amber-500 pl-5">
+          <p className="text-stone-700 font-medium leading-relaxed border-s-2 border-amber-500 ps-5">
             {t.closing}
           </p>
         </div>
@@ -321,7 +322,7 @@ export default function Home({ lang }: { lang: Lang }) {
               ].map(([k, v]) => (
                 <div key={k} className="flex justify-between gap-4 text-sm border-b border-stone-100 pb-3 last:border-0 last:pb-0">
                   <dt className="text-stone-500">{k}</dt>
-                  <dd className="text-stone-900 font-medium text-right">{v}</dd>
+                  <dd className="text-stone-900 font-medium text-end">{v}</dd>
                 </div>
               ))}
             </dl>
