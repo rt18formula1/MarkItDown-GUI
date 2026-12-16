@@ -15,7 +15,7 @@ const copy = {
     twitterDescription:
       "ドラッグ＆ドロップでMarkdownに変換。ターミナル不要のmacOS向けユーティリティです。",
     locale: "ja_JP",
-    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES"],
+    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -41,7 +41,7 @@ const copy = {
     twitterDescription:
       "Drag and drop to convert files to Markdown. A macOS utility that needs no terminal.",
     locale: "en_US",
-    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES"],
+    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -68,7 +68,7 @@ const copy = {
     twitterDescription:
       "拖放即可把文件转换成 Markdown。一款无需终端的 macOS 工具。",
     locale: "zh_CN",
-    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES"],
+    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -95,7 +95,7 @@ const copy = {
     twitterDescription:
       "드래그 앤 드롭으로 파일을 Markdown으로 변환. 터미널이 필요 없는 macOS 유틸리티입니다.",
     locale: "ko_KR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -122,7 +122,7 @@ const copy = {
     twitterDescription:
       "ड्रैग एंड ड्रॉप से फ़ाइलों को Markdown में बदलें। टर्मिनल की ज़रूरत न पड़ने वाली macOS उपयोगिता।",
     locale: "hi_IN",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -149,7 +149,7 @@ const copy = {
     twitterDescription:
       "Arrastra y suelta para convertir archivos a Markdown. Una utilidad para macOS que no necesita terminal.",
     locale: "es_ES",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "pt_BR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -163,6 +163,33 @@ const copy = {
       "MarkItDown-GUI es una app para macOS que convierte archivos PDF, Word, Excel y PowerPoint a Markdown con solo arrastrar y soltar.",
     appDescription:
       "Una interfaz gráfica para macOS de MarkItDown, la herramienta de código abierto de Microsoft, que no necesita terminal ni entorno de Python. Arrastra y suelta un archivo para convertirlo a Markdown, revisa el resultado y cópialo con un clic.",
+    authorName: "Ryusei Tsukamoto",
+    authorAlternateName: "塚本隆正",
+  },
+  pt: {
+    path: "/pt",
+    title: "MarkItDown-GUI｜Converta arquivos PDF e do Office para Markdown no macOS",
+    description:
+      "O MarkItDown-GUI é um aplicativo para macOS que converte arquivos PDF, Word, Excel e PowerPoint para Markdown apenas arrastando e soltando, sem terminal nem ambiente Python. Ideal para preparar documentos antes de passá-los para a IA.",
+    ogDescription:
+      "Converta arquivos PDF, Word, Excel e PowerPoint para Markdown arrastando e soltando. Um utilitário para a barra de menus do macOS, sem terminal nem ambiente Python.",
+    twitterDescription:
+      "Arraste e solte para converter arquivos para Markdown. Um utilitário para macOS que não precisa de terminal.",
+    locale: "pt_BR",
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES"],
+    keywords: [
+      "MarkItDown",
+      "MarkItDown-GUI",
+      "conversor para Markdown",
+      "PDF para Markdown",
+      "Word para Markdown",
+      "macOS",
+      "pré-processamento para IA",
+    ],
+    websiteDescription:
+      "O MarkItDown-GUI é um aplicativo para macOS que converte arquivos PDF, Word, Excel e PowerPoint para Markdown apenas arrastando e soltando.",
+    appDescription:
+      "Uma interface gráfica para macOS do MarkItDown, a ferramenta de código aberto da Microsoft, que não precisa de terminal nem ambiente Python. Arraste e solte um arquivo para convertê-lo para Markdown, confira o resultado e copie com um clique.",
     authorName: "Ryusei Tsukamoto",
     authorAlternateName: "塚本隆正",
   },
@@ -184,6 +211,7 @@ export function siteMetadata(lang: Lang): Metadata {
         ko: "/ko",
         hi: "/hi",
         es: "/es",
+        pt: "/pt",
         "x-default": "/",
       },
     },
