@@ -7,6 +7,7 @@
 - 商品名: MarkItDown-GUI
 - URL: https://markitdown.meteora-cs.com/
 - English: https://markitdown.meteora-cs.com/en
+- 中国語（簡体字）: https://markitdown.meteora-cs.com/zh
 - 対応OS: macOS（Windows・Linux非対応）
 - 価格: 500円（買い切り、BOOTHでダウンロード販売）
 - 購入: https://meteor-cs.booth.pm/items/9057523
@@ -44,6 +45,7 @@ MarkItDown-GUI is a macOS app that converts PDF, Word, Excel, and PowerPoint fil
 - Product: MarkItDown-GUI
 - URL (English): https://markitdown.meteora-cs.com/en
 - URL (Japanese): https://markitdown.meteora-cs.com/
+- URL (Simplified Chinese): https://markitdown.meteora-cs.com/zh
 - OS: macOS (Windows and Linux are not supported)
 - Price: 500 JPY, one-time purchase, available as a download on BOOTH
 - Purchase: https://meteor-cs.booth.pm/items/9057523
@@ -73,6 +75,45 @@ No. Just drag and drop a file to convert it, preview the result, and copy it wit
 
 #### How can I contact you?
 Please email support@meteora-cs.com.
+
+
+## 简体中文
+
+MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel 和 PowerPoint 文件转换为 Markdown。无需终端或 Python 环境，就能使用 Microsoft 的开源工具 MarkItDown，适合在把资料交给 AI 之前做预处理。
+
+- 产品名称: MarkItDown-GUI
+- URL（简体中文）: https://markitdown.meteora-cs.com/zh
+- URL（日语）: https://markitdown.meteora-cs.com/
+- URL（英语）: https://markitdown.meteora-cs.com/en
+- 支持系统: macOS（不支持 Windows 和 Linux）
+- 价格: 500 日元，一次性购买，在 BOOTH 以下载形式销售
+- 购买: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- 联系: support@meteora-cs.com
+- 转换引擎: Microsoft 的开源工具 MarkItDown
+
+### 使用方法
+
+1. 把要转换的 PDF 或 Office 文件拖放到应用窗口中。
+2. MarkItDown 引擎自动将其转换为 Markdown。
+3. 预览确认，一键复制，粘贴到 AI 工具中。
+
+### 常见问题
+
+#### MarkItDown-GUI 是什么？
+一款 macOS 应用，只需拖放即可将 PDF、Word、Excel、PowerPoint 等文件转换为 Markdown。无需终端或 Python 环境，就能使用 Microsoft 的开源工具 MarkItDown。
+
+#### 支持哪些系统？
+仅支持 macOS，不支持 Windows 和 Linux。
+
+#### 价格是多少？
+500 日元，一次性购买，在 BOOTH 以下载形式销售。
+
+#### 需要终端或 Python 环境吗？
+不需要。拖放文件即可转换，预览确认后一键复制。
+
+#### 如何联系？
+请发送邮件至 support@meteora-cs.com。
 
 
 Sitemap: https://markitdown.meteora-cs.com/sitemap.xml

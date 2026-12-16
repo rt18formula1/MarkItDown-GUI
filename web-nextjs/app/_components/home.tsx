@@ -107,7 +107,11 @@ export default function Home({ lang }: { lang: Lang }) {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const otherLangHref = lang === 'ja' ? '/en' : '/';
+  const langLinks = [
+    { code: 'ja', href: '/', hrefLang: 'ja', label: '日本語' },
+    { code: 'en', href: '/en', hrefLang: 'en', label: 'English' },
+    { code: 'zh', href: '/zh', hrefLang: 'zh-CN', label: '简体中文' },
+  ].filter((link) => link.code !== lang);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 grain">
@@ -124,20 +128,23 @@ export default function Home({ lang }: { lang: Lang }) {
             <Logo className="w-6 h-6 text-amber-600" />
             <span>MarkItDown-GUI</span>
           </a>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-4 sm:gap-6">
             <a href="#features" className="hidden sm:inline text-sm text-stone-600 hover:text-stone-900 transition-colors">
               {t.navFeatures}
             </a>
             <a href="#how" className="hidden sm:inline text-sm text-stone-600 hover:text-stone-900 transition-colors">
               {t.navHowItWorks}
             </a>
-            <a
-              href={otherLangHref}
-              hrefLang={lang === 'ja' ? 'en' : 'ja'}
-              className="text-sm text-stone-600 hover:text-stone-900 transition-colors"
-            >
-              {t.langSwitch}
-            </a>
+            {langLinks.map((link) => (
+              <a
+                key={link.code}
+                href={link.href}
+                hrefLang={link.hrefLang}
+                className="text-sm text-stone-600 hover:text-stone-900 transition-colors whitespace-nowrap"
+              >
+                {link.label}
+              </a>
+            ))}
             <a
               href={BOOTH_URL}
               target="_blank"
@@ -384,9 +391,11 @@ export default function Home({ lang }: { lang: Lang }) {
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="text-stone-500 hover:text-stone-900 transition-colors">
               GitHub
             </a>
-            <a href={otherLangHref} hrefLang={lang === 'ja' ? 'en' : 'ja'} className="text-stone-500 hover:text-stone-900 transition-colors">
-              {t.langSwitch}
-            </a>
+            {langLinks.map((link) => (
+              <a key={link.code} href={link.href} hrefLang={link.hrefLang} className="text-stone-500 hover:text-stone-900 transition-colors">
+                {link.label}
+              </a>
+            ))}
           </div>
         </div>
       </footer>

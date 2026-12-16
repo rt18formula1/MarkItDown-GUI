@@ -29,7 +29,7 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang={lang}
+      lang={lang === "zh" ? "zh-CN" : lang}
       className={`${geistSans.variable} ${geistMono.variable} ${notoSansJP.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-stone-50 text-stone-900">
