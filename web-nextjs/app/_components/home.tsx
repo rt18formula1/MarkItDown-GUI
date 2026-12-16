@@ -127,6 +127,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'tr', href: '/tr', hrefLang: 'tr', label: 'Türkçe' },
     { code: 'pl', href: '/pl', hrefLang: 'pl', label: 'Polski' },
     { code: 'sv', href: '/sv', hrefLang: 'sv', label: 'Svenska' },
+    { code: 'uk', href: '/uk', hrefLang: 'uk', label: 'Українська' },
   ].filter((link) => link.code !== lang);
 
   return (
