@@ -6,6 +6,7 @@
 
 - 商品名: MarkItDown-GUI
 - URL: https://markitdown.meteora-cs.com/
+- English: https://markitdown.meteora-cs.com/en
 - 対応OS: macOS（Windows・Linux非対応）
 - 価格: 500円（買い切り、BOOTHでダウンロード販売）
 - 購入: https://meteor-cs.booth.pm/items/9057523
@@ -35,5 +36,43 @@ macOSに対応しています。WindowsとLinuxには対応していません。
 
 ### 問い合わせ先はどこですか？
 support@meteora-cs.com までご連絡ください。
+
+## English
+
+MarkItDown-GUI is a macOS app that converts PDF, Word, Excel, and PowerPoint files to Markdown by drag and drop. It lets you use Microsoft's open-source MarkItDown without a terminal or Python setup, which makes it handy for preparing documents before feeding them to AI tools.
+
+- Product: MarkItDown-GUI
+- URL (English): https://markitdown.meteora-cs.com/en
+- URL (Japanese): https://markitdown.meteora-cs.com/
+- OS: macOS (Windows and Linux are not supported)
+- Price: 500 JPY, one-time purchase, available as a download on BOOTH
+- Purchase: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- Contact: support@meteora-cs.com
+- Conversion engine: Microsoft's open-source MarkItDown
+
+### How it works
+
+1. Drag and drop the PDF or Office file you want to convert into the app window.
+2. The MarkItDown engine converts it to Markdown automatically.
+3. Preview the result, copy it with one click, and paste it into your AI tool.
+
+### Frequently asked questions
+
+#### What is MarkItDown-GUI?
+A macOS app that converts PDF, Word, Excel, PowerPoint and other files to Markdown by drag and drop. It lets you use Microsoft's open-source MarkItDown without a terminal or Python setup.
+
+#### Which OS does it support?
+macOS only. Windows and Linux are not supported.
+
+#### How much does it cost?
+500 JPY, one-time purchase, available as a download on BOOTH.
+
+#### Do I need a terminal or Python?
+No. Just drag and drop a file to convert it, preview the result, and copy it with one click.
+
+#### How can I contact you?
+Please email support@meteora-cs.com.
+
 
 Sitemap: https://markitdown.meteora-cs.com/sitemap.xml
