@@ -121,7 +121,7 @@ body {
   html { scroll-behavior: auto; }
 }
 
-/* RTL (ar/he): letter-spacing breaks Arabic joining and crowds Hebrew */
+/* RTL (ar/he/fa): letter-spacing breaks Arabic/Persian joining and crowds Hebrew */
 [dir="rtl"] .tracking-tight {
   letter-spacing: normal;
 }
