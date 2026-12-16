@@ -133,6 +133,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'fi', href: '/fi', hrefLang: 'fi', label: 'Suomi' },
     { code: 'no', href: '/no', hrefLang: 'no', label: 'Norsk' },
     { code: 'hu', href: '/hu', hrefLang: 'hu', label: 'Magyar' },
+    { code: 'ro', href: '/ro', hrefLang: 'ro', label: 'Română' },
   ].filter((link) => link.code !== lang);
 
   return (
