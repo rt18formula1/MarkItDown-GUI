@@ -116,6 +116,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'es', href: '/es', hrefLang: 'es', label: 'Español' },
     { code: 'pt', href: '/pt', hrefLang: 'pt', label: 'Português' },
     { code: 'de', href: '/de', hrefLang: 'de', label: 'Deutsch' },
+    { code: 'fr', href: '/fr', hrefLang: 'fr', label: 'Français' },
   ].filter((link) => link.code !== lang);
 
   return (
