@@ -8,6 +8,7 @@
 - URL: https://markitdown.meteora-cs.com/
 - English: https://markitdown.meteora-cs.com/en
 - 中国語（簡体字）: https://markitdown.meteora-cs.com/zh
+- 韓国語: https://markitdown.meteora-cs.com/ko
 - 対応OS: macOS（Windows・Linux非対応）
 - 価格: 500円（買い切り、BOOTHでダウンロード販売）
 - 購入: https://meteor-cs.booth.pm/items/9057523
@@ -46,6 +47,7 @@ MarkItDown-GUI is a macOS app that converts PDF, Word, Excel, and PowerPoint fil
 - URL (English): https://markitdown.meteora-cs.com/en
 - URL (Japanese): https://markitdown.meteora-cs.com/
 - URL (Simplified Chinese): https://markitdown.meteora-cs.com/zh
+- URL (Korean): https://markitdown.meteora-cs.com/ko
 - OS: macOS (Windows and Linux are not supported)
 - Price: 500 JPY, one-time purchase, available as a download on BOOTH
 - Purchase: https://meteor-cs.booth.pm/items/9057523
@@ -85,6 +87,7 @@ MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel
 - URL（简体中文）: https://markitdown.meteora-cs.com/zh
 - URL（日语）: https://markitdown.meteora-cs.com/
 - URL（英语）: https://markitdown.meteora-cs.com/en
+- URL（韩语）: https://markitdown.meteora-cs.com/ko
 - 支持系统: macOS（不支持 Windows 和 Linux）
 - 价格: 500 日元，一次性购买，在 BOOTH 以下载形式销售
 - 购买: https://meteor-cs.booth.pm/items/9057523
@@ -114,6 +117,47 @@ MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel
 
 #### 如何联系？
 请发送邮件至 support@meteora-cs.com。
+
+
+
+## 한국어
+
+MarkItDown-GUI는 PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으로 Markdown으로 변환하는 macOS 앱입니다. 터미널이나 Python 환경 없이 Microsoft의 오픈소스 도구 MarkItDown을 사용할 수 있어, AI 도구에 자료를 넘기기 전 전처리에 활용하기 좋습니다.
+
+- 제품명: MarkItDown-GUI
+- URL (한국어): https://markitdown.meteora-cs.com/ko
+- URL (일본어): https://markitdown.meteora-cs.com/
+- URL (영어): https://markitdown.meteora-cs.com/en
+- URL (중국어 간체): https://markitdown.meteora-cs.com/zh
+- 지원 OS: macOS (Windows와 Linux는 지원하지 않음)
+- 가격: 500엔, 일회성 구매, BOOTH에서 다운로드 판매
+- 구매: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- 문의: support@meteora-cs.com
+- 변환 엔진: Microsoft의 오픈소스 도구 MarkItDown
+
+### 사용 방법
+
+1. 변환하고 싶은 PDF나 Office 파일을 앱 창에 드래그 앤 드롭합니다.
+2. MarkItDown 엔진이 자동으로 Markdown으로 변환합니다.
+3. 미리보기로 확인하고 원클릭으로 복사해 AI 도구에 붙여넣습니다.
+
+### 자주 묻는 질문
+
+#### MarkItDown-GUI란 무엇인가요?
+PDF·Word·Excel·PowerPoint 등의 파일을 드래그 앤 드롭으로 Markdown으로 변환하는 macOS용 앱입니다. 터미널이나 Python 환경 없이 Microsoft의 오픈소스 도구 MarkItDown을 사용할 수 있습니다.
+
+#### 지원 OS는 무엇인가요?
+macOS만 지원합니다. Windows와 Linux는 지원하지 않습니다.
+
+#### 가격은 얼마인가요?
+500엔 일회성 구매이며, BOOTH에서 다운로드로 판매하고 있습니다.
+
+#### 터미널이나 Python 준비가 필요한가요?
+필요 없습니다. 파일을 드래그 앤 드롭하면 변환되고, 미리보기로 확인한 뒤 원클릭으로 복사할 수 있습니다.
+
+#### 문의처는 어디인가요?
+support@meteora-cs.com으로 연락해 주세요.
 
 
 Sitemap: https://markitdown.meteora-cs.com/sitemap.xml

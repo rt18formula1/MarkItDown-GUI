@@ -15,7 +15,7 @@ const copy = {
     twitterDescription:
       "ドラッグ＆ドロップでMarkdownに変換。ターミナル不要のmacOS向けユーティリティです。",
     locale: "ja_JP",
-    alternateLocale: ["en_US", "zh_CN"],
+    alternateLocale: ["en_US", "zh_CN", "ko_KR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -41,7 +41,7 @@ const copy = {
     twitterDescription:
       "Drag and drop to convert files to Markdown. A macOS utility that needs no terminal.",
     locale: "en_US",
-    alternateLocale: ["ja_JP", "zh_CN"],
+    alternateLocale: ["ja_JP", "zh_CN", "ko_KR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -68,7 +68,7 @@ const copy = {
     twitterDescription:
       "拖放即可把文件转换成 Markdown。一款无需终端的 macOS 工具。",
     locale: "zh_CN",
-    alternateLocale: ["ja_JP", "en_US"],
+    alternateLocale: ["ja_JP", "en_US", "ko_KR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -82,6 +82,33 @@ const copy = {
       "MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel 和 PowerPoint 文件转换为 Markdown。",
     appDescription:
       "Microsoft 开源工具 MarkItDown 的 macOS 图形界面应用，无需终端或 Python 环境。拖放文件即可转换为 Markdown，预览结果并一键复制。",
+    authorName: "Ryusei Tsukamoto",
+    authorAlternateName: "塚本隆正",
+  },
+  ko: {
+    path: "/ko",
+    title: "MarkItDown-GUI｜macOS에서 PDF와 Office 파일을 Markdown으로 변환",
+    description:
+      "MarkItDown-GUI는 PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으로 Markdown으로 변환하는 macOS 앱입니다. 터미널이나 Python 환경이 필요 없으며, AI에 자료를 넘기기 전 전처리에 활용할 수 있습니다.",
+    ogDescription:
+      "PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으로 Markdown으로 변환하세요. 터미널이나 Python 환경이 필요 없는 macOS 메뉴 막대 유틸리티입니다.",
+    twitterDescription:
+      "드래그 앤 드롭으로 파일을 Markdown으로 변환. 터미널이 필요 없는 macOS 유틸리티입니다.",
+    locale: "ko_KR",
+    alternateLocale: ["ja_JP", "en_US", "zh_CN"],
+    keywords: [
+      "MarkItDown",
+      "MarkItDown-GUI",
+      "Markdown 변환",
+      "PDF Markdown 변환",
+      "Word Markdown 변환",
+      "macOS",
+      "AI 전처리",
+    ],
+    websiteDescription:
+      "MarkItDown-GUI는 PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으로 Markdown으로 변환하는 macOS 앱입니다.",
+    appDescription:
+      "터미널이나 Python 환경 없이 Microsoft의 오픈소스 도구 MarkItDown을 사용할 수 있는 macOS용 GUI 앱입니다. 파일을 드래그 앤 드롭하면 Markdown으로 변환되고, 미리보기와 원클릭 복사가 가능합니다.",
     authorName: "Ryusei Tsukamoto",
     authorAlternateName: "塚本隆正",
   },
@@ -100,6 +127,7 @@ export function siteMetadata(lang: Lang): Metadata {
         ja: "/",
         en: "/en",
         "zh-CN": "/zh",
+        ko: "/ko",
         "x-default": "/",
       },
     },
