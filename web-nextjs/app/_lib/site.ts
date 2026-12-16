@@ -1331,7 +1331,7 @@ export function siteMetadata(lang: Lang): Metadata {
         ml: "/ml",
         pa: "/pa",
         sw: "/sw",
-        fil: "/fil",
+        "fil-PH": "/fil",
         "x-default": "/",
       },
     },
