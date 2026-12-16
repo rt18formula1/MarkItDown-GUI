@@ -130,6 +130,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'uk', href: '/uk', hrefLang: 'uk', label: 'Українська' },
     { code: 'cs', href: '/cs', hrefLang: 'cs', label: 'Čeština' },
     { code: 'da', href: '/da', hrefLang: 'da', label: 'Dansk' },
+    { code: 'fi', href: '/fi', hrefLang: 'fi', label: 'Suomi' },
   ].filter((link) => link.code !== lang);
 
   return (
