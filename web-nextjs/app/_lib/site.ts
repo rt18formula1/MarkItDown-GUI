@@ -15,7 +15,7 @@ const copy = {
     twitterDescription:
       "ドラッグ＆ドロップでMarkdownに変換。ターミナル不要のmacOS向けユーティリティです。",
     locale: "ja_JP",
-    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -41,7 +41,7 @@ const copy = {
     twitterDescription:
       "Drag and drop to convert files to Markdown. A macOS utility that needs no terminal.",
     locale: "en_US",
-    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -68,7 +68,7 @@ const copy = {
     twitterDescription:
       "拖放即可把文件转换成 Markdown。一款无需终端的 macOS 工具。",
     locale: "zh_CN",
-    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -95,7 +95,7 @@ const copy = {
     twitterDescription:
       "드래그 앤 드롭으로 파일을 Markdown으로 변환. 터미널이 필요 없는 macOS 유틸리티입니다.",
     locale: "ko_KR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -122,7 +122,7 @@ const copy = {
     twitterDescription:
       "ड्रैग एंड ड्रॉप से फ़ाइलों को Markdown में बदलें। टर्मिनल की ज़रूरत न पड़ने वाली macOS उपयोगिता।",
     locale: "hi_IN",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -149,7 +149,7 @@ const copy = {
     twitterDescription:
       "Arrastra y suelta para convertir archivos a Markdown. Una utilidad para macOS que no necesita terminal.",
     locale: "es_ES",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -176,7 +176,7 @@ const copy = {
     twitterDescription:
       "Arraste e solte para converter arquivos para Markdown. Um utilitário para macOS que não precisa de terminal.",
     locale: "pt_BR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -203,7 +203,7 @@ const copy = {
     twitterDescription:
       "Ziehen und ablegen, um Dateien in Markdown umzuwandeln. Ein Dienstprogramm für macOS, das kein Terminal braucht.",
     locale: "de_DE",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -230,7 +230,7 @@ const copy = {
     twitterDescription:
       "Glissez-déposez pour convertir vos fichiers en Markdown. Un utilitaire pour macOS qui n’a pas besoin du terminal.",
     locale: "fr_FR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -257,7 +257,7 @@ const copy = {
     twitterDescription:
       "Trascina e rilascia per convertire i file in Markdown. Una utility per macOS che non ha bisogno del terminale.",
     locale: "it_IT",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -284,7 +284,7 @@ const copy = {
     twitterDescription:
       "Sleep en zet neer om bestanden om te zetten naar Markdown. Een hulpprogramma voor macOS dat geen terminal nodig heeft.",
     locale: "nl_NL",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -311,7 +311,7 @@ const copy = {
     twitterDescription:
       "Перетащите файл, чтобы преобразовать его в Markdown. Утилита для macOS, которой не нужен терминал.",
     locale: "ru_RU",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -338,7 +338,7 @@ const copy = {
     twitterDescription:
       "اسحب الملف وأفلته لتحويله إلى Markdown. أداة لنظام macOS لا تحتاج إلى الطرفية.",
     locale: "ar_AR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -365,7 +365,7 @@ const copy = {
     twitterDescription:
       "Seret dan letakkan untuk mengonversi berkas ke Markdown. Utilitas macOS yang tidak memerlukan terminal.",
     locale: "id_ID",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -392,7 +392,7 @@ const copy = {
     twitterDescription:
       "Kéo và thả để chuyển đổi tệp sang Markdown. Tiện ích macOS không cần terminal.",
     locale: "vi_VN",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -419,7 +419,7 @@ const copy = {
     twitterDescription:
       "ลากแล้ววางเพื่อแปลงไฟล์เป็น Markdown ยูทิลิตี macOS ที่ไม่ต้องใช้เทอร์มินัล",
     locale: "th_TH",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -446,7 +446,7 @@ const copy = {
     twitterDescription:
       "Sürükleyip bırakarak dosyaları Markdown’a dönüştürün. Terminal gerektirmeyen bir macOS aracı.",
     locale: "tr_TR",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -473,7 +473,7 @@ const copy = {
     twitterDescription:
       "Przeciągnij i upuść, aby konwertować pliki do Markdown. Narzędzie dla macOS, które nie wymaga terminala.",
     locale: "pl_PL",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -500,7 +500,7 @@ const copy = {
     twitterDescription:
       "Dra och släpp för att konvertera filer till Markdown. Ett verktyg för macOS som inte behöver någon terminal.",
     locale: "sv_SE",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -527,7 +527,7 @@ const copy = {
     twitterDescription:
       "Перетягніть і відпустіть, щоб перетворити файли на Markdown. Утиліта для macOS, якій не потрібен термінал.",
     locale: "uk_UA",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -554,7 +554,7 @@ const copy = {
     twitterDescription:
       "Přetáhněte a pusťte, abyste převedli soubory do Markdownu. Utilita pro macOS, která nepotřebuje terminál.",
     locale: "cs_CZ",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -581,7 +581,7 @@ const copy = {
     twitterDescription:
       "Træk og slip for at konvertere filer til Markdown. Et værktøj til macOS, der ikke har brug for en terminal.",
     locale: "da_DK",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -608,7 +608,7 @@ const copy = {
     twitterDescription:
       "Vedä ja pudota muuntaaksesi tiedostot Markdowniksi. macOS-apuohjelma, joka ei tarvitse päätettä.",
     locale: "fi_FI",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -635,7 +635,7 @@ const copy = {
     twitterDescription:
       "Dra og slipp for å konvertere filer til Markdown. Et verktøy for macOS som ikke trenger terminal.",
     locale: "nb_NO",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "hu_HU", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -662,7 +662,7 @@ const copy = {
     twitterDescription:
       "Húzd és ejtsd a fájlokat a Markdownná alakításhoz. macOS segédprogram, amelyhez nem kell terminál.",
     locale: "hu_HU",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "ro_RO", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "ro_RO", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -689,7 +689,7 @@ const copy = {
     twitterDescription:
       "Trage și plasează pentru a converti fișiere în Markdown. Un utilitar pentru macOS care nu are nevoie de terminal.",
     locale: "ro_RO",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "sk_SK", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "sk_SK", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -716,7 +716,7 @@ const copy = {
     twitterDescription:
       "Pretiahnite a pustite, aby ste previedli súbory do Markdownu. Utilita pre macOS, ktorá nepotrebuje terminál.",
     locale: "sk_SK",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "bg_BG"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "bg_BG", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -743,7 +743,7 @@ const copy = {
     twitterDescription:
       "Плъзнете и пуснете, за да преобразувате файлове в Markdown. Помощна програма за macOS, която не се нуждае от терминал.",
     locale: "bg_BG",
-    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK"],
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "hr_HR"],
     keywords: [
       "MarkItDown",
       "MarkItDown-GUI",
@@ -757,6 +757,33 @@ const copy = {
       "MarkItDown-GUI е приложение за macOS, което чрез плъзгане и пускане преобразува файлове PDF, Word, Excel и PowerPoint в Markdown.",
     appDescription:
       "Графичен интерфейс за macOS за MarkItDown, инструмента с отворен код от Microsoft, който не се нуждае от терминал или настройка на Python. Плъзнете и пуснете файл, за да го преобразувате в Markdown, проверете резултата и го копирайте с едно щракване.",
+    authorName: "Ryusei Tsukamoto",
+    authorAlternateName: "塚本隆正",
+  },
+  hr: {
+    path: "/hr",
+    title: "MarkItDown-GUI｜Pretvara datoteke PDF i Office u Markdown na macOS-u",
+    description:
+      "MarkItDown-GUI je aplikacija za macOS koja povlačenjem i ispuštanjem pretvara datoteke PDF, Word, Excel i PowerPoint u Markdown — bez terminala i postavljanja Pythona. Pripremite dokumente za AI u nekoliko sekundi.",
+    ogDescription:
+      "Pretvara datoteke PDF, Word, Excel i PowerPoint u Markdown povlačenjem i ispuštanjem. Uslužni program u traci izbornika macOS-a — bez terminala i postavljanja Pythona.",
+    twitterDescription:
+      "Povucite i ispustite da biste pretvorili datoteke u Markdown. Uslužni program za macOS kojem terminal ne treba.",
+    locale: "hr_HR",
+    alternateLocale: ["ja_JP", "en_US", "zh_CN", "ko_KR", "hi_IN", "es_ES", "pt_BR", "de_DE", "fr_FR", "it_IT", "nl_NL", "ru_RU", "ar_AR", "id_ID", "vi_VN", "th_TH", "tr_TR", "pl_PL", "sv_SE", "uk_UA", "cs_CZ", "da_DK", "fi_FI", "nb_NO", "hu_HU", "ro_RO", "sk_SK", "bg_BG"],
+    keywords: [
+      "MarkItDown",
+      "MarkItDown-GUI",
+      "pretvarač u Markdown",
+      "PDF u Markdown",
+      "Word u Markdown",
+      "macOS",
+      "priprema za AI",
+    ],
+    websiteDescription:
+      "MarkItDown-GUI je aplikacija za macOS koja povlačenjem i ispuštanjem pretvara datoteke PDF, Word, Excel i PowerPoint u Markdown.",
+    appDescription:
+      "Grafičko sučelje za macOS za MarkItDown, Microsoftov alat otvorenog koda, kojem ne trebaju terminal ni postavljanje Pythona. Povucite i ispustite datoteku da biste je pretvorili u Markdown, provjerite rezultat i kopirajte ga jednim klikom.",
     authorName: "Ryusei Tsukamoto",
     authorAlternateName: "塚本隆正",
   },
@@ -800,6 +827,7 @@ export function siteMetadata(lang: Lang): Metadata {
         ro: "/ro",
         sk: "/sk",
         bg: "/bg",
+        hr: "/hr",
         "x-default": "/",
       },
     },
