@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html
       lang={lang === "zh" ? "zh-CN" : lang}
-      dir={lang === "ar" ? "rtl" : undefined}
+      dir={lang === "ar" || lang === "he" ? "rtl" : undefined}
       className={`${geistSans.variable} ${geistMono.variable} ${notoSansJP.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-stone-50 text-stone-900">
