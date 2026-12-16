@@ -146,6 +146,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'fa', href: '/fa', hrefLang: 'fa', label: 'فارسی' },
     { code: 'ur', href: '/ur', hrefLang: 'ur', label: 'اردو' },
     { code: 'bn', href: '/bn', hrefLang: 'bn', label: 'বাংলা' },
+    { code: 'ta', href: '/ta', hrefLang: 'ta', label: 'தமிழ்' },
   ].filter((link) => link.code !== lang);
 
   return (
