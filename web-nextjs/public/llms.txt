@@ -10,6 +10,7 @@
 - 中国語（簡体字）: https://markitdown.meteora-cs.com/zh
 - 韓国語: https://markitdown.meteora-cs.com/ko
 - ヒンディー語: https://markitdown.meteora-cs.com/hi
+- スペイン語: https://markitdown.meteora-cs.com/es
 - 対応OS: macOS（Windows・Linux非対応）
 - 価格: 500円（買い切り、BOOTHでダウンロード販売）
 - 購入: https://meteor-cs.booth.pm/items/9057523
@@ -50,6 +51,7 @@ MarkItDown-GUI is a macOS app that converts PDF, Word, Excel, and PowerPoint fil
 - URL (Simplified Chinese): https://markitdown.meteora-cs.com/zh
 - URL (Korean): https://markitdown.meteora-cs.com/ko
 - URL (Hindi): https://markitdown.meteora-cs.com/hi
+- URL (Spanish): https://markitdown.meteora-cs.com/es
 - OS: macOS (Windows and Linux are not supported)
 - Price: 500 JPY, one-time purchase, available as a download on BOOTH
 - Purchase: https://meteor-cs.booth.pm/items/9057523
@@ -91,6 +93,7 @@ MarkItDown-GUI 是一款 macOS 应用，只需拖放即可将 PDF、Word、Excel
 - URL（英语）: https://markitdown.meteora-cs.com/en
 - URL（韩语）: https://markitdown.meteora-cs.com/ko
 - URL（印地语）: https://markitdown.meteora-cs.com/hi
+- URL（西班牙语）: https://markitdown.meteora-cs.com/es
 - 支持系统: macOS（不支持 Windows 和 Linux）
 - 价格: 500 日元，一次性购买，在 BOOTH 以下载形式销售
 - 购买: https://meteor-cs.booth.pm/items/9057523
@@ -133,6 +136,7 @@ MarkItDown-GUI는 PDF·Word·Excel·PowerPoint 파일을 드래그 앤 드롭으
 - URL (영어): https://markitdown.meteora-cs.com/en
 - URL (중국어 간체): https://markitdown.meteora-cs.com/zh
 - URL (힌디어): https://markitdown.meteora-cs.com/hi
+- URL (스페인어): https://markitdown.meteora-cs.com/es
 - 지원 OS: macOS (Windows와 Linux는 지원하지 않음)
 - 가격: 500엔, 일회성 구매, BOOTH에서 다운로드 판매
 - 구매: https://meteor-cs.booth.pm/items/9057523
@@ -174,6 +178,7 @@ MarkItDown-GUI एक macOS ऐप है जो PDF, Word, Excel और PowerPo
 - URL (अंग्रेज़ी): https://markitdown.meteora-cs.com/en
 - URL (सरलीकृत चीनी): https://markitdown.meteora-cs.com/zh
 - URL (कोरियाई): https://markitdown.meteora-cs.com/ko
+- URL (स्पेनिश): https://markitdown.meteora-cs.com/es
 - समर्थित OS: macOS (Windows और Linux समर्थित नहीं हैं)
 - कीमत: 500 येन, एक बार की खरीद, BOOTH पर डाउनलोड के रूप में उपलब्ध
 - खरीद: https://meteor-cs.booth.pm/items/9057523
@@ -203,6 +208,49 @@ MarkItDown-GUI एक macOS ऐप है जो PDF, Word, Excel और PowerPo
 
 #### संपर्क कैसे करें?
 कृपया support@meteora-cs.com पर ईमेल करें।
+
+
+
+## Español
+
+MarkItDown-GUI es una app para macOS que convierte archivos PDF, Word, Excel y PowerPoint a Markdown con solo arrastrar y soltar. Te permite usar MarkItDown, la herramienta de código abierto de Microsoft, sin terminal ni entorno de Python, lo que la hace ideal para preparar documentos antes de pasárselos a las herramientas de IA.
+
+- Producto: MarkItDown-GUI
+- URL (español): https://markitdown.meteora-cs.com/es
+- URL (japonés): https://markitdown.meteora-cs.com/
+- URL (inglés): https://markitdown.meteora-cs.com/en
+- URL (chino simplificado): https://markitdown.meteora-cs.com/zh
+- URL (coreano): https://markitdown.meteora-cs.com/ko
+- URL (hindi): https://markitdown.meteora-cs.com/hi
+- Sistema: macOS (no es compatible con Windows ni Linux)
+- Precio: 500 yenes, pago único, disponible como descarga en BOOTH
+- Compra: https://meteor-cs.booth.pm/items/9057523
+- GitHub: https://github.com/rt18formula1/MarkItDown-GUI
+- Contacto: support@meteora-cs.com
+- Motor de conversión: MarkItDown, la herramienta de código abierto de Microsoft
+
+### Cómo funciona
+
+1. Arrastra y suelta el PDF o archivo de Office que quieras convertir en la ventana de la app.
+2. El motor de MarkItDown lo convierte automáticamente a Markdown.
+3. Revisa el resultado en la vista previa, cópialo con un clic y pégalo en tu herramienta de IA.
+
+### Preguntas frecuentes
+
+#### ¿Qué es MarkItDown-GUI?
+Una app para macOS que convierte archivos PDF, Word, Excel, PowerPoint y otros a Markdown con solo arrastrar y soltar. Te permite usar MarkItDown, la herramienta de código abierto de Microsoft, sin terminal ni entorno de Python.
+
+#### ¿Qué sistema operativo es compatible?
+Solo macOS. No es compatible con Windows ni Linux.
+
+#### ¿Cuánto cuesta?
+500 yenes, pago único, disponible como descarga en BOOTH.
+
+#### ¿Necesito la terminal o preparar Python?
+No. Solo tienes que arrastrar y soltar un archivo para convertirlo.
+
+#### ¿Cómo puedo contactar?
+Escríbenos a support@meteora-cs.com.
 
 
 Sitemap: https://markitdown.meteora-cs.com/sitemap.xml
