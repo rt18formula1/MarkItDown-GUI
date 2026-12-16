@@ -153,6 +153,7 @@ export default function Home({ lang }: { lang: Lang }) {
     { code: 'kn', href: '/kn', hrefLang: 'kn', label: 'ಕನ್ನಡ' },
     { code: 'ml', href: '/ml', hrefLang: 'ml', label: 'മലയാളം' },
     { code: 'pa', href: '/pa', hrefLang: 'pa', label: 'ਪੰਜਾਬੀ' },
+    { code: 'sw', href: '/sw', hrefLang: 'sw', label: 'Kiswahili' },
   ].filter((link) => link.code !== lang);
 
   return (
